@@ -10,7 +10,7 @@ A browser app for program-generated line drawings. Write a drawing in Gleam and 
 
 - Edit a drawing's code next to the canvas
 - Control the shape and animation speed with sliders
-- Built-in drawings, including fractals such as the Sierpinski triangle, Koch snowflake and fractal tree
+- Built-in drawings, including fractals such as the Sierpinski triangle, Koch snowflake and pentagon mandala
 - Create your own drawings from the Drawing menu
 
 ## Built with
